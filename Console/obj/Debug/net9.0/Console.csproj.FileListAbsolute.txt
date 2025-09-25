@@ -1,0 +1,14 @@
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\bin\Debug\net9.0\Console.exe
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\bin\Debug\net9.0\Console.deps.json
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\bin\Debug\net9.0\Console.runtimeconfig.json
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\bin\Debug\net9.0\Console.dll
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\bin\Debug\net9.0\Console.pdb
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.AssemblyInfoInputs.cache
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.AssemblyInfo.cs
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.csproj.CoreCompileInputs.cache
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.dll
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\refint\Console.dll
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.pdb
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\Console.genruntimeconfig.cache
+C:\Users\Kasymov Abdujalil\Desktop\HW25-09\Console\obj\Debug\net9.0\ref\Console.dll
